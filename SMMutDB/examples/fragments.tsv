@@ -1,0 +1,9 @@
+sample	chrom	pos	ref	alt	target	focal_status	focal_reason	raw_fragments	raw_lower_bound	broad_n	stringent_n	broad_target	stringent_target	outgroup_evaluable	weak_groups	credible_groups
+D01	chrDemo	201	A	G	G	BOTH	presence_probe	24		24	24	12/6/6	12/6/6	11	0	0
+D01	chrDemo	501	C	T,G	G	BROAD_ONLY	novel_broad_only	24		24	12	12/6/6	0/0/0			
+D01	chrDemo	801	AT	A	A	BOTH	presence_probe	24		24	24	12/6/6	12/6/6	11	0	0
+D01	chrDemo	1101	A	AC,ACC	ACC	BOTH	focal_technical_pass	24		24	24	12/6/6	12/6/6	11	0	0
+D01	chrDemo	1701	G	A	G,A	BOTH	focal_pair_pass	24		24	24	12/6/6,12/6/6	12/6/6,12/6/6	11	0	0
+D01	chrDemo	2901	G	A,C	A	BOTH	presence_probe	24		24	24	12/6/6	12/6/6	11	0	0
+D01	chrDemo	2901	G	A,C	C	BOTH	presence_probe	24		24	24	12/6/6	12/6/6	11	0	0
+D01	chrDemo	3201	A	G	A	BOTH	presence_probe	24		24	24	12/6/6	12/6/6	11	0	0

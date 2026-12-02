@@ -1,0 +1,15 @@
+sample	mother_group	role
+D01	G01	derived
+D02	G01	derived
+D03	G02	derived
+D04	G03	derived
+D05	G04	derived
+D06	G05	derived
+D07	G06	derived
+D08	G07	derived
+D09	G08	derived
+D10	G09	derived
+D11	G10	derived
+D12	G11	derived
+D13	G12	derived
+CK	.	control
