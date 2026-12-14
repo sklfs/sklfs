@@ -45,4 +45,4 @@ The example has 13 artificial derived vines and one control. Across 11 candidate
 
 For input formats, commands and the interpretation of the output columns, see [RUNNING.md](RUNNING.md). For the definitions of a fragment, an informative observation and a sharing group, see [evidence/README.md](evidence/README.md).
 
-The study reads are registered under GSA CRA047486 (BioProject PRJCA070546). For questions about the study inputs, contact Chao Ma, School of Agriculture and Biology, Shanghai Jiao Tong University, at chaoma2015@sjtu.edu.cn.
+The study reads are deposited in the NCBI Sequence Read Archive under study SRP765429 (BioProject PRJNA1577603; runs SRR42314830–SRR42315355). For questions about the study inputs, contact Chao Ma, School of Agriculture and Biology, Shanghai Jiao Tong University, at chaoma2015@sjtu.edu.cn.
