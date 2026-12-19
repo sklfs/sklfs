@@ -1,0 +1,6 @@
+method_key	label	n_samples	median	q25	q75	min	max
+cross_control_kept	Cross-group single control	87	654049.0	598418.0	805639.5	507589	1308334
+within_control_kept	Within-group single control	87	617947.0	587902.5	670233.0	543290	1295446
+cohort_bg_kept	ClonalBG cohort background (pre-read)	87	71988.0	68833.0	94508.0	62325	170256
+priority_targets	ClonalBG priority (HC + Candidate)	87	11829.0	11124.0	17135.5	9200	53569
+high_confidence_targets	ClonalBG High-confidence	87	299.0	265.5	470.5	0	961

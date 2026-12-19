@@ -1,0 +1,12 @@
+dataset	total_calls	hc_num	hc_pct	cand_num	cand_pct	prov_shared_num	prov_shared_pct	prov_outgroup_or_complex_num	prov_focal_pending_num	total_recalled_num	total_recall_pct	plot_in_fig	note
+Single-ref (87 acc., non-BG)	12692	7620	60.04	1914	15.08	1112	8.76	231	881	10646	83.88	1	Cohort-polarized callable calls not absorbed into pan-clade working background
+Haplotype-based (79 acc., non-BG)	20733	11507	55.5	4648	22.42	2234	10.78	1156	1078	18389	88.69	1	HAchr cohort-polarized callable calls not absorbed into pan-clade working background (11762 HBchr-only records outside HaplotypeA)
+Haplotype-based (79 acc., <=2 clades)	31705	11504	36.28	4643	14.64	2564	8.09	1501	1063	18711	59.02	0	HAchr callable 1-2 clade somatic calls (11762 HBchr-only records outside HaplotypeA)
+Single-ref (87 acc., all callable)	38447	7620	19.82	1914	4.98	1388	3.61	507	881	10922	28.41	0	All cohort-polarized calls present in de novo diploid GATK joint VCF
+Single-ref (87 acc., all polarized)	58597	7620	13.0	1914	3.27	1388	2.37	507	881	10922	18.64	0	All cohort-polarized calls in Zenodo Single_reference VCF (incl. sites absent from diploid GATK VCF)
+Haplotype-based (79 acc., HAchr callable)	32845	11507	35.03	4648	14.15	2593	7.89	1515	1078	18748	57.08	0	All HAchr cohort-polarized calls present in de novo diploid GATK joint VCF
+Haplotype-based (79 acc., HAchr all)	33433	11507	34.42	4648	13.9	2593	7.76	1515	1078	18748	56.08	0	All HAchr cohort-polarized calls in Zenodo Haplotype_based VCF
+Bingtang SNVs (877, callable)	439	266	60.59	27	6.15	110	25.06	107	3	403	91.8	0	Bingtang-clade locus+allele match (incl. 1/1->0/1 REF polarity)
+Bingtang SNVs (877, all)	877	266	30.33	27	3.08	110	12.54	107	3	403	45.95	0	All 877 published rows in Supplementary Table 8
+LoF loci (69, callable)	35	15	42.86	13	37.14	0	0.0	0	0	28	80.0	0	Cohort-wide locus+allele match on callable LoF loci
+LoF loci (69, all)	69	15	21.74	13	18.84	0	0.0	0	0	28	40.58	0	All 69 published rows in Supplementary Table 9

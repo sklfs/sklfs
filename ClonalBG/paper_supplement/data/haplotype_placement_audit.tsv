@@ -1,0 +1,3 @@
+tier	total	low_ambig_num	low_ambig_pct	competing_num	competing_pct	unresolved_num	unresolved_pct	preexist_hapb_num
+High-confidence	14132	6831	48.34	5553	39.29	1748	12.37	141
+Candidate >=4 ALT	86677	25974	29.97	54139	62.46	6564	7.57	690

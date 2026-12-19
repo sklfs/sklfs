@@ -1,0 +1,53 @@
+# Compiled artifacts & binaries
+bin/
+clonalbg/bin/
+build/
+dist/
+*.egg-info/
+*.exe
+*.o
+*.so
+*.dylib
+*.dll
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Sequencing, alignment, and variant files
+*.bam
+*.bam.bai
+*.bai
+*.cram
+*.crai
+*.sam
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.vcf
+*.vcf.gz
+*.vcf.gz.tbi
+*.tbi
+*.g.vcf
+*.g.vcf.gz
+*.fa
+*.fasta
+*.fna
+*.fai
+*.dict
+*.amb
+*.ann
+*.bwt
+*.pac
+*.sa
+*.tsv.gz
+*.txt.gz
+
+# Runtime directories
+run/
+.venv/
+*.tmp
+*.log

@@ -1,0 +1,20 @@
+name: clonalbg
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python>=3.10
+  - cxx-compiler
+  - numpy>=1.21
+  - pysam>=0.17
+  - scipy>=1.8
+  - matplotlib>=3.5
+  - openpyxl>=3.0
+  - bwa
+  - samtools>=1.13
+  - bcftools>=1.13
+  - fastp
+  - gatk4>=4.3
+  - minimap2
+  - pip
